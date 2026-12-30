@@ -1,0 +1,11 @@
+numpy
+pandas
+openpyxl
+scipy
+scikit-learn
+xgboost
+tensorflow
+sentence-transformers
+hdbscan
+matplotlib
+jupyterlab
